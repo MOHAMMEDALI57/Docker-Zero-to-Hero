@@ -7,7 +7,7 @@ Some of the most commonly used docker commands are
 Lists docker images on the host machine.
 
 ### docker build
-
+execute in the same path of dockerfile
 Builds image from Dockerfile.
 
 ### docker run
@@ -43,7 +43,7 @@ Removes an image from the host machine.
 
 ### docker pull
 
-Downloads an image from the configured registry.
+Downloads an image from the configured registry by docker deamon.
 
 ### docker push
 
@@ -51,7 +51,7 @@ Uploads an image to the configured registry.
 
 ### docker exec
 
-Run a command in a running container.
+Run a command in a running container in bash to interact.
 
 ### docker network
 
